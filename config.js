@@ -1,5 +1,5 @@
-// Satu-satunya file yang perlu diubah setelah Apps Script di-deploy.
+// Alamat server Apps Script "Dokumen Saya".
+// URL ini tetap selama deploy ulang memakai "Kelola deployment → Versi baru" (bukan "Deployment baru").
 window.APP_CONFIG = {
-  // Tempel URL Web App dari Apps Script "Dokumen Saya" (berakhiran /exec)
-  API_URL: 'TEMPEL-URL-EXEC-DI-SINI',
+  API_URL: 'https://script.google.com/macros/s/AKfycbzhzvpk8bLlQCRAEKvUmkIDIK3DyDLinQ0yYUMrY7HSBTzryLx3Nwkd45HlEfbD2bqL/exec',
 };
