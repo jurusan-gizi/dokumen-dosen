@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dokumen Saya · Gizi-Link</title>
+<meta name="theme-color" content="#00807e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://jurusan-gizi.github.io/sso.js"></script>
+<script src="config.js"></script>
+</head>
+<body>
+<header class="kop">
+  <div class="kop-isi">
+    <div class="ikon-kop" aria-hidden="true">📂</div>
+    <div>
+      <p class="eyebrow">Gizi-Link · Dosen &amp; Staf</p>
+      <h1>Dokumen Saya</h1>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Belum masuk -->
+  <section id="layar-masuk" class="kartu" hidden>
+    <h2>Masuk lewat Gizi-Link</h2>
+    <p class="redup">SK, surat tugas, serta izin penelitian &amp; pengabmas atas nama Anda tampil setelah masuk dengan akun dosen/staf Gizi-Link.</p>
+    <button type="button" class="tombol utama penuh" id="btn-masuk">Masuk ke Gizi-Link</button>
+  </section>
+
+  <!-- Daftar dokumen -->
+  <section id="layar-daftar" hidden>
+    <div class="kartu sapa">
+      <div>
+        <p class="redup kecil">Dokumen atas nama</p>
+        <h2 id="nama">–</h2>
+      </div>
+      <label class="saklar" id="wadah-semua" hidden><input type="checkbox" id="semua"> Semua dosen</label>
+    </div>
+
+    <div class="alat">
+      <input type="search" id="cari" placeholder="Cari perihal, nomor, atau tahun…" aria-label="Cari dokumen">
+      <div class="chip" id="chip" role="tablist" aria-label="Kategori"></div>
+    </div>
+
+    <p class="status" id="status" role="status">Memuat dokumen…</p>
+    <ul class="daftar" id="daftar"></ul>
+    <p class="catatan">Dokumen diambil dari folder Drive jurusan dan dikenali dari <b>NIP</b> yang tertulis di dalamnya, termasuk lampiran daftar nama. Dokumen baru biasanya muncul paling lama 10–20 menit setelah diunggah admin. Bila ada yang belum muncul, hubungi admin jurusan.</p>
+  </section>
+</main>
+
+<div class="tirai" id="tirai" hidden>
+  <div class="pratinjau" role="dialog" aria-modal="true" aria-labelledby="pr-judul">
+    <div class="pr-kepala">
+      <b id="pr-judul">Dokumen</b>
+      <span class="pr-aksi">
+        <a class="tombol kecil" id="pr-unduh" download>⬇ Unduh</a>
+        <button type="button" class="tombol kecil" id="pr-tutup" aria-label="Tutup">✕</button>
+      </span>
+    </div>
+    <iframe id="pr-bingkai" title="Pratinjau dokumen"></iframe>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
